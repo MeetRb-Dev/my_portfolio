@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "components/ui/ParticleBackground.jsx", "components/navigation/Navbar.tsx", "components/3d/DeveloperRoom.tsx"  ],
   "exclude": ["node_modules"]
 }
